@@ -1,5 +1,20 @@
 {
-  "dexter_persona": "stoic",
-  "admin_channel": 1430974160284422224,
-  "notification_channel": 1359535955647926303
+  "global": {
+    "dexter_persona": null,
+    "auto_role": null,
+    "admin_channel": null,
+    "notification_channel": null
+  },
+  "1358504582577393725": {
+    "dexter_persona": "stoic",
+    "auto_role": 1365701829782147185,
+    "admin_channel": 1430974160284422224,
+    "notification_channel": 1359535955647926303
+  },
+  "1410618342229934103": {
+    "dexter_persona": "stoic",
+    "auto_role": null,
+    "admin_channel": null,
+    "notification_channel": null
+  }
 }
